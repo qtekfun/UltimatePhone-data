@@ -107,7 +107,7 @@ business key regardless of phone, so the coverage denominator stays correct. The
 
 | Workflow | When | What |
 |---|---|---|
-| `verify.yml` | PRs, pushes to `main` | workflow YAML + `bash -n` of every `run:` block and `scripts/*.sh`; yamllint; **licence audit** (fails if any source card lacks `licence` or `redistribution`, a licence note, or fits no schema); pytest |
+| `verify.yml` | PRs, pushes to `master` | workflow YAML + `bash -n` of every `run:` block and `scripts/*.sh`; yamllint; **licence audit** (fails if any source card lacks `licence` or `redistribution`, a licence note, or fits no schema); pytest |
 | `build-businesses.yml` | monthly (day 1) and manual (`regions`, `dry_run`) | frees disk, installs osmium-tool, rebuilds the chosen regions, carries over everything else from the latest release, signs, verifies, publishes `data-<date>` and prunes to the 2 newest |
 | `build-spam.yml` | daily and manual (`dry_run`) | rebuilds spam packs (only `package` sources) and rules, carries over business packs, signs, verifies, publishes; publishes nothing when nothing changed |
 
