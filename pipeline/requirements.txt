@@ -1,8 +1,8 @@
 # Pinned runtime and test dependencies. Python 3.12.
-phonenumbers==9.0.41
-PyYAML==6.0.3
-cryptography==50.0.2
+phonenumbers==9.0.46
+PyYAML==6.0.5
+cryptography==51.0.1
 jsonschema==4.26.0
-osmium==4.3.1
-pytest==9.1.1
+osmium==4.4.0
+pytest==9.2.0
 yamllint==1.38.0
